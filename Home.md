@@ -1,6 +1,7 @@
 Welcome to the MagicText wiki!
 
-/////////////////   # G E N E R A L L Y   R E L E V A N T   W O R D S    /////////////////
+/////////////////////////////////////////////////
+##GENERALLY RELEVANT WORDS   
 
 
 <story>
